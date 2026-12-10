@@ -3,6 +3,17 @@
     <channel>
         <title>Yaven</title>
         <item>
+            <title>1.7.38</title>
+            <pubDate>Thu, 10 Dec 2026 10:45:53 +0000</pubDate>
+            <sparkle:version>106</sparkle:version>
+            <sparkle:criticalUpdate sparkle:version="60"/>
+            <sparkle:minimumAutoupdateVersion>60</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>106</sparkle:ignoreSkippedUpgradesBelowVersion>
+            <sparkle:shortVersionString>1.7.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/nprice4/yaven-releases/releases/download/v1.7.38/Yaven.dmg" length="131466152" type="application/octet-stream" sparkle:edSignature="pTloJoeMYPLe8SK4fPSd7i6ZHiQ/Wc9qjlkm2yM0R6AZeGq1FmnPGNzaTOqI8hKvBfdBGz9E3YpOLX3d7hd3Cw=="/>
+        </item>
+        <item>
             <title>1.7.37</title>
             <pubDate>Sat, 05 Dec 2026 09:41:57 +0000</pubDate>
             <sparkle:version>105</sparkle:version>
@@ -34,20 +45,6 @@
             <sparkle:shortVersionString>1.7.35</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/nprice4/yaven-releases/releases/download/v1.7.35/Yaven.dmg" length="128710350" type="application/octet-stream" sparkle:edSignature="F/eGSlBBJpedUGxZy7165z+Dhp5Xnim42bR0tgbYklm6PB/nJf2T+NhzWrzEKRvWIKFXLTjEVwkqYMsfrxbCBQ=="/>
-        </item>
-        <item>
-            <title>1.7.34</title>
-            <pubDate>Thu, 26 Nov 2026 00:16:47 -0500</pubDate>
-            <sparkle:version>102</sparkle:version>
-            <sparkle:criticalUpdate sparkle:version="60"/>
-            <sparkle:minimumAutoupdateVersion>60</sparkle:minimumAutoupdateVersion>
-            <sparkle:ignoreSkippedUpgradesBelowVersion>102</sparkle:ignoreSkippedUpgradesBelowVersion>
-            <sparkle:shortVersionString>1.7.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/nprice4/yaven-releases/releases/download/v1.7.34/Yaven.dmg" length="127792243" type="application/octet-stream" sparkle:edSignature="FePHvK4zwcXUaiKdcoq3UI9XchBJtPHJb7fS4ONdr1uv+qFguKoR5INl974kllcAZO9pUabhO+rB+CUbCCsMCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/nprice4/yaven-releases/releases/download/v1.7.34/Yaven102-98.delta" sparkle:deltaFrom="98" length="34762434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yvzXBw21p2CajDAe32VPoRn870szk9r+3V907I/k54XONa1gsfZo44scyAsnuoEKcLcEcaRPGxtxzd8Xm736BQ=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>1.6.52</title>
