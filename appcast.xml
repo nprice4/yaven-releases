@@ -3,6 +3,14 @@
     <channel>
         <title>Yaven</title>
         <item>
+            <title>1.7.42</title>
+            <pubDate>Wed, 16 Dec 2026 12:20:45 +0000</pubDate>
+            <sparkle:version>111</sparkle:version>
+            <sparkle:shortVersionString>1.7.42</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/nprice4/yaven-releases/releases/download/v1.7.42/Yaven.dmg" length="133502576" type="application/octet-stream" sparkle:edSignature="NCebHLmu5UMcebbGwuENJMwSlkUm1x/9QY3knvwgstGRodtDs0B6N0r/xsa5zNo2bzO9JoIF8YG1Ox6EhoGmCQ=="/>
+        </item>
+        <item>
             <title>1.7.41</title>
             <pubDate>Tue, 15 Dec 2026 00:42:07 +0000</pubDate>
             <sparkle:version>109</sparkle:version>
@@ -34,17 +42,6 @@
             <sparkle:shortVersionString>1.7.39</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/nprice4/yaven-releases/releases/download/v1.7.39/Yaven.dmg" length="131640810" type="application/octet-stream" sparkle:edSignature="dnU+86vvZwObQRYueikznpLBntRWCfKN0ZY+qxsKhYQ08yk3mIDY7AoRgw8kMgIIdlIi5E6ZcJ6IbV1ScQHGDw=="/>
-        </item>
-        <item>
-            <title>1.7.38</title>
-            <pubDate>Thu, 10 Dec 2026 10:45:53 +0000</pubDate>
-            <sparkle:version>106</sparkle:version>
-            <sparkle:criticalUpdate sparkle:version="60"/>
-            <sparkle:minimumAutoupdateVersion>60</sparkle:minimumAutoupdateVersion>
-            <sparkle:ignoreSkippedUpgradesBelowVersion>106</sparkle:ignoreSkippedUpgradesBelowVersion>
-            <sparkle:shortVersionString>1.7.38</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/nprice4/yaven-releases/releases/download/v1.7.38/Yaven.dmg" length="131466152" type="application/octet-stream" sparkle:edSignature="pTloJoeMYPLe8SK4fPSd7i6ZHiQ/Wc9qjlkm2yM0R6AZeGq1FmnPGNzaTOqI8hKvBfdBGz9E3YpOLX3d7hd3Cw=="/>
         </item>
         <item>
             <title>1.6.52</title>
